@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — BBC Reading Assistant</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, 'PingFang SC', 'Segoe UI', sans-serif;
+    background: #f8f9fa;
+    color: #333;
+    line-height: 1.7;
+  }
+
+  /* Header */
+  .header {
+    background: linear-gradient(135deg, #bb1919, #e63946);
+    padding: 48px 0 40px;
+    text-align: center;
+    color: white;
+  }
+  .header .logo {
+    font-size: 40px; margin-bottom: 12px;
+  }
+  .header h1 {
+    font-size: 28px; font-weight: 800; margin-bottom: 8px;
+  }
+  .header p {
+    font-size: 14px; opacity: 0.8;
+  }
+  .header .updated {
+    display: inline-block;
+    background: rgba(255,255,255,0.15);
+    border: 1px solid rgba(255,255,255,0.25);
+    font-size: 12px; padding: 4px 14px; border-radius: 20px;
+    margin-top: 12px;
+  }
+
+  /* Content */
+  .container {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 48px 24px;
+  }
+
+  /* Summary Box */
+  .summary-box {
+    background: #e8f5e9;
+    border: 1px solid #a5d6a7;
+    border-radius: 12px;
+    padding: 20px 24px;
+    margin-bottom: 36px;
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+  }
+  .summary-box .sb-icon { font-size: 28px; flex-shrink: 0; }
+  .summary-box .sb-title { font-size: 15px; font-weight: 700; color: #2e7d32; margin-bottom: 6px; }
+  .summary-box ul { padding-left: 16px; }
+  .summary-box li { font-size: 13px; color: #388e3c; margin-bottom: 4px; }
+
+  /* Section */
+  .section {
+    margin-bottom: 40px;
+  }
+  .section h2 {
+    font-size: 20px; font-weight: 800; color: #1a1a1a;
+    margin-bottom: 14px;
+    display: flex; align-items: center; gap: 10px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #f0f0f0;
+  }
+  .section h2 .s-icon {
+    width: 32px; height: 32px; border-radius: 8px;
+    background: #fdecea; display: flex; align-items: center; justify-content: center;
+    font-size: 16px; flex-shrink: 0;
+  }
+  .section p {
+    font-size: 14px; color: #555; margin-bottom: 12px;
+  }
+  .section ul, .section ol {
+    padding-left: 20px; margin-bottom: 12px;
+  }
+  .section li { font-size: 14px; color: #555; margin-bottom: 6px; }
+
+  /* Data Table */
+  .data-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+    margin-bottom: 16px;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid #eee;
+  }
+  .data-table thead { background: #f5f5f5; }
+  .data-table th {
+    padding: 10px 16px; text-align: left;
+    font-weight: 700; color: #555;
+    border-bottom: 1px solid #eee;
+  }
+  .data-table td {
+    padding: 10px 16px;
+    border-bottom: 1px solid #f5f5f5;
+    color: #555;
+  }
+  .data-table tr:last-child td { border-bottom: none; }
+  .data-table tr:hover td { background: #fafafa; }
+  .tag-local { background: #e8f5e9; color: #2e7d32; font-size: 11px; font-weight: 600; padding: 2px 8px; border-radius: 8px; }
+  .tag-no { background: #fdecea; color: #c62828; font-size: 11px; font-weight: 600; padding: 2px 8px; border-radius: 8px; }
+  .tag-user { background: #e3f2fd; color: #1565c0; font-size: 11px; font-weight: 600; padding: 2px 8px; border-radius: 8px; }
+
+  /* Permission table */
+  .perm-table {
+    width: 100%; border-collapse: collapse;
+    font-size: 13px; margin-bottom: 16px;
+    border-radius: 10px; overflow: hidden;
+    border: 1px solid #eee;
+  }
+  .perm-table thead { background: #f5f5f5; }
+  .perm-table th { padding: 10px 16px; text-align: left; font-weight: 700; color: #555; border-bottom: 1px solid #eee; }
+  .perm-table td { padding: 10px 16px; border-bottom: 1px solid #f5f5f5; color: #555; }
+  .perm-table tr:last-child td { border-bottom: none; }
+
+  /* Contact */
+  .contact-box {
+    background: linear-gradient(135deg, #f8f4ff, #ede7f6);
+    border: 1px solid #ce93d8;
+    border-radius: 12px;
+    padding: 24px;
+    text-align: center;
+  }
+  .contact-box h3 { font-size: 16px; font-weight: 700; color: #4a148c; margin-bottom: 8px; }
+  .contact-box p { font-size: 13px; color: #7b1fa2; }
+  .contact-box a { color: #6a1b9a; font-weight: 700; }
+
+  /* Footer */
+  footer {
+    background: #1a1a1a;
+    color: rgba(255,255,255,0.5);
+    text-align: center;
+    padding: 24px;
+    font-size: 12px;
+  }
+  footer a { color: rgba(255,255,255,0.7); }
+
+  /* Language toggle */
+  .lang-notice {
+    background: #fff8e1; border: 1px solid #ffe082;
+    border-radius: 8px; padding: 10px 16px;
+    font-size: 12px; color: #f57f17;
+    margin-bottom: 24px;
+  }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="logo">📖</div>
+  <h1>Privacy Policy</h1>
+  <p>BBC Reading Assistant — Chrome Extension</p>
+  <div class="updated">Last updated: April 2026</div>
+</div>
+
+<div class="container">
+
+  <div class="lang-notice">
+    🌐 This page is available in Chinese below / 以下提供中文版本
+  </div>
+
+  <!-- TL;DR Summary -->
+  <div class="summary-box">
+    <span class="sb-icon">✅</span>
+    <div>
+      <div class="sb-title">Privacy at a glance — We respect your data.</div>
+      <ul>
+        <li>We do NOT collect, store, or transmit your personal data to any server we own.</li>
+        <li>All vocabulary and settings are stored locally in your browser only.</li>
+        <li>Your API Key is stored locally and sent ONLY to the AI provider you configured.</li>
+        <li>Article content is sent only to your chosen AI API for analysis.</li>
+        <li>No analytics, no tracking, no cookies from us.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- 1. Overview -->
+  <div class="section">
+    <h2><span class="s-icon">📋</span> 1. Overview</h2>
+    <p>BBC Reading Assistant ("the Extension") is a Chrome browser extension that helps users read BBC news articles by generating AI-powered Chinese summaries and extracting key vocabulary. This privacy policy explains what data the Extension accesses, how it uses that data, and your rights.</p>
+    <p>We take your privacy seriously. The Extension is designed with a "local-first" principle — your data stays on your device.</p>
+  </div>
+
+  <!-- 2. Data we access -->
+  <div class="section">
+    <h2><span class="s-icon">🔍</span> 2. Data We Access</h2>
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>Data Type</th>
+          <th>Purpose</th>
+          <th>Storage</th>
+          <th>Sent Externally?</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>BBC article text</strong></td>
+          <td>Sent to AI API for analysis</td>
+          <td>Not stored</td>
+          <td><span class="tag-user">To AI API only</span></td>
+        </tr>
+        <tr>
+          <td><strong>API Key</strong></td>
+          <td>Authenticate to AI service</td>
+          <td><span class="tag-local">Local (chrome.storage)</span></td>
+          <td><span class="tag-user">To AI provider only</span></td>
+        </tr>
+        <tr>
+          <td><strong>Vocabulary words</strong></td>
+          <td>Build your personal word list</td>
+          <td><span class="tag-local">Local only</span></td>
+          <td><span class="tag-no">Never</span></td>
+        </tr>
+        <tr>
+          <td><strong>Extension settings</strong></td>
+          <td>Remember your preferences</td>
+          <td><span class="tag-local">Local only</span></td>
+          <td><span class="tag-no">Never</span></td>
+        </tr>
+        <tr>
+          <td><strong>Browsing history</strong></td>
+          <td>Not accessed</td>
+          <td>N/A</td>
+          <td><span class="tag-no">Never</span></td>
+        </tr>
+        <tr>
+          <td><strong>Personal identity</strong></td>
+          <td>Not collected</td>
+          <td>N/A</td>
+          <td><span class="tag-no">Never</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- 3. Third-party APIs -->
+  <div class="section">
+    <h2><span class="s-icon">🤖</span> 3. Third-Party AI Services</h2>
+    <p>When you analyze an article, the Extension sends the article text and your API request to the AI provider you configured. The following providers are supported:</p>
+    <ul>
+      <li><strong>DeepSeek</strong> — deepseek.com (recommended, cost-effective)</li>
+      <li><strong>OpenAI</strong> — openai.com (GPT-4o, GPT-3.5)</li>
+      <li><strong>OpenRouter</strong> — openrouter.ai (multi-model aggregator)</li>
+      <li><strong>Azure OpenAI</strong> — azure.microsoft.com</li>
+    </ul>
+    <p>Please review the privacy policy of your chosen AI provider. The Extension developer has no control over how these providers handle your data.</p>
+    <p>The Extension does <strong>not</strong> operate its own backend server. There is no intermediary between your browser and the AI provider you choose.</p>
+  </div>
+
+  <!-- 4. Permissions -->
+  <div class="section">
+    <h2><span class="s-icon">🔒</span> 4. Chrome Permissions Explained</h2>
+    <table class="perm-table">
+      <thead>
+        <tr><th>Permission</th><th>Why We Need It</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><code>activeTab</code></td><td>Read the content of the current BBC article tab when you click "Analyze"</td></tr>
+        <tr><td><code>storage</code></td><td>Save your vocabulary, settings, and API key locally in the browser</td></tr>
+        <tr><td><code>scripting</code></td><td>Inject the content script to extract article text from BBC pages</td></tr>
+        <tr><td>Host: bbc.com, bbc.co.uk</td><td>Only active on BBC news pages — not on any other sites</td></tr>
+        <tr><td>Host: AI API domains</td><td>Make requests to the AI service you configured</td></tr>
+      </tbody>
+    </table>
+    <p>The Extension requests the minimum permissions necessary. It does <strong>not</strong> have access to your passwords, form data, or any non-BBC pages.</p>
+  </div>
+
+  <!-- 5. Data retention -->
+  <div class="section">
+    <h2><span class="s-icon">🗂️</span> 5. Data Retention & Deletion</h2>
+    <p>All data is stored in your browser's local storage (<code>chrome.storage.local</code>). You can delete it at any time by:</p>
+    <ul>
+      <li>Removing individual words from the vocabulary page</li>
+      <li>Clearing the Extension storage from Chrome's settings</li>
+      <li>Uninstalling the Extension (all data is deleted automatically)</li>
+    </ul>
+    <p>We do not retain any copies of your data.</p>
+  </div>
+
+  <!-- 6. Children -->
+  <div class="section">
+    <h2><span class="s-icon">👶</span> 6. Children's Privacy</h2>
+    <p>The Extension is not directed at children under 13. We do not knowingly collect personal data from children.</p>
+  </div>
+
+  <!-- 7. Changes -->
+  <div class="section">
+    <h2><span class="s-icon">📝</span> 7. Changes to This Policy</h2>
+    <p>We may update this Privacy Policy from time to time. Changes will be reflected by the "Last updated" date at the top of this page. Continued use of the Extension after changes constitutes acceptance of the revised policy.</p>
+  </div>
+
+  <!-- Chinese version -->
+  <hr style="border:none;border-top:2px solid #eee;margin:40px 0;">
+
+  <h2 style="font-size:22px;font-weight:900;color:#bb1919;margin-bottom:20px;">📖 隐私政策（中文版）</h2>
+
+  <div class="summary-box">
+    <span class="sb-icon">✅</span>
+    <div>
+      <div class="sb-title">简而言之 — 我们保护您的隐私</div>
+      <ul>
+        <li>我们<strong>不收集、不存储、不上传</strong>任何您的个人数据。</li>
+        <li>生词本和设置仅存储在您的浏览器本地。</li>
+        <li>您的 API Key 仅本地加密存储，仅在分析时发送给您所选择的 AI 服务提供商。</li>
+        <li>文章内容仅发送给您配置的 AI 接口用于分析，不经过任何第三方中转。</li>
+        <li>无统计追踪、无 Cookie、无任何行为监控。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2><span class="s-icon">📋</span> 1. 概述</h2>
+    <p>BBC 英语阅读助手（以下简称"插件"）是一款 Chrome 浏览器扩展程序，帮助用户阅读 BBC 新闻文章。本隐私政策说明插件访问哪些数据、如何使用这些数据，以及您的权利。</p>
+    <p>我们遵循"本地优先"原则——您的数据保留在您的设备上。</p>
+  </div>
+
+  <div class="section">
+    <h2><span class="s-icon">🤖</span> 2. 第三方 AI 服务</h2>
+    <p>当您点击"分析"时，插件会将文章文本通过您配置的 API Key 发送给您所选择的 AI 服务提供商（DeepSeek、OpenAI 等）。插件开发者不运营任何后端服务器，您的请求直接从浏览器发送至 AI 提供商，无任何中间商。</p>
+    <p>请参阅您所选 AI 提供商的隐私政策，了解他们如何处理请求数据。</p>
+  </div>
+
+  <div class="section">
+    <h2><span class="s-icon">🗂️</span> 3. 数据删除</h2>
+    <p>所有数据存储在浏览器本地存储（<code>chrome.storage.local</code>）中。您可以随时：</p>
+    <ul>
+      <li>在生词本页面删除单个词汇</li>
+      <li>在 Chrome 设置中清除扩展存储</li>
+      <li>卸载插件（所有数据将自动删除）</li>
+    </ul>
+  </div>
+
+  <!-- Contact -->
+  <div class="contact-box">
+    <h3>📬 Contact / 联系我们</h3>
+    <p>有任何关于隐私的问题，请通过 GitHub Issues 联系。<br>
+    For privacy concerns, please open an issue on GitHub.<br><br>
+    <a href="https://github.com/your-username/bbc-reading-assistant" target="_blank">🔗 GitHub Repository</a>
+    </p>
+  </div>
+
+</div>
+
+<footer>
+  <p>BBC Reading Assistant · Privacy Policy · © 2026</p>
+  <p style="margin-top:6px;">This extension is not affiliated with or endorsed by the BBC.</p>
+</footer>
+
+</body>
+</html>
